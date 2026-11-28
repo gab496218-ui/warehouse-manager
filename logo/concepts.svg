@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="1074" viewBox="0 0 1600 1074"><rect width="1600" height="1074" fill="#f7f7f4"/><text x="60" y="78" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="40" font-weight="700" fill="#161616">Warehouse Manager — logo concepts</text><text x="60" y="116" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#6b6b6b">Concepts for review — pick a direction (or tell me what you like in each).</text><rect x="60" y="150" width="474.667" height="864" rx="18" fill="#fff" stroke="#161616" stroke-width="2"/><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 256 256" x="90" y="190" width="414.667" height="300" preserveAspectRatio="xMidYMid meet">
+  <title id="c0-title">Warehouse Manager — Bay W</title>
+  <path id="c0-rack" fill="#111" d="M16 36 H48 V180 A8 8 0 0 0 56 188 H104 A8 8 0 0 0 112 180 V100 H144 V180 A8 8 0 0 0 152 188 H200 A8 8 0 0 0 208 180 V36 H240 V180 A40 40 0 0 1 200 220 H56 A40 40 0 0 1 16 180 Z"/>
+  <rect id="c0-crate" fill="#111" x="58" y="134" width="44" height="44" rx="6"/>
+</svg>
+</g><g><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" x="90" y="514" width="414.667" height="210" preserveAspectRatio="xMidYMid meet">
+<rect width="256" height="256" rx="56" fill="#2f62d8"/>
+<g transform="translate(38.4 38.4) scale(0.7)">
+  <path id="l0-rack" fill="#ffffff" d="M16 36 H48 V180 A8 8 0 0 0 56 188 H104 A8 8 0 0 0 112 180 V100 H144 V180 A8 8 0 0 0 152 188 H200 A8 8 0 0 0 208 180 V36 H240 V180 A40 40 0 0 1 200 220 H56 A40 40 0 0 1 16 180 Z"/>
+  <path id="l0-crate" fill="#f2b04a" d="M48 124 H112 V180 A8 8 0 0 1 104 188 H56 A8 8 0 0 1 48 180 Z"/>
+</g>
+</svg>
+</g><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 256 256" x="90" y="750" width="64" height="64" preserveAspectRatio="xMidYMid meet">
+  <title id="s064-title">Warehouse Manager — Bay W</title>
+  <path id="s064-rack" fill="#111" d="M16 36 H48 V180 A8 8 0 0 0 56 188 H104 A8 8 0 0 0 112 180 V100 H144 V180 A8 8 0 0 0 152 188 H200 A8 8 0 0 0 208 180 V36 H240 V180 A40 40 0 0 1 200 220 H56 A40 40 0 0 1 16 180 Z"/>
+  <rect id="s064-crate" fill="#111" x="58" y="134" width="44" height="44" rx="6"/>
+</svg>
+</g><text x="122" y="834" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">64px</text><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 256 256" x="180" y="782" width="32" height="32" preserveAspectRatio="xMidYMid meet">
+  <title id="s032-title">Warehouse Manager — Bay W</title>
+  <path id="s032-rack" fill="#111" d="M16 36 H48 V180 A8 8 0 0 0 56 188 H104 A8 8 0 0 0 112 180 V100 H144 V180 A8 8 0 0 0 152 188 H200 A8 8 0 0 0 208 180 V36 H240 V180 A40 40 0 0 1 200 220 H56 A40 40 0 0 1 16 180 Z"/>
+  <rect id="s032-crate" fill="#111" x="58" y="134" width="44" height="44" rx="6"/>
+</svg>
+</g><text x="196" y="834" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">32px</text><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 256 256" x="238" y="798" width="16" height="16" preserveAspectRatio="xMidYMid meet">
+  <title id="s016-title">Warehouse Manager — Bay W</title>
+  <path id="s016-rack" fill="#111" d="M16 36 H48 V180 A8 8 0 0 0 56 188 H104 A8 8 0 0 0 112 180 V100 H144 V180 A8 8 0 0 0 152 188 H200 A8 8 0 0 0 208 180 V36 H240 V180 A40 40 0 0 1 200 220 H56 A40 40 0 0 1 16 180 Z"/>
+  <rect id="s016-crate" fill="#111" x="58" y="134" width="44" height="44" rx="6"/>
+</svg>
+</g><text x="246" y="834" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">16px</text><text x="90.0" y="870" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#161616">A · Bay W</text><text x="90.0" y="898" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#161616" letter-spacing="1.5">RECOMMENDED</text><text x="90.0" y="932" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#555">A square-cut W that is also a two-bay</text><text x="90.0" y="958" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#555">shelf: one bay holds a crate, one is free.</text><rect x="562.667" y="150" width="474.667" height="864" rx="18" fill="#fff" stroke="#e4e4e0" stroke-width="1"/><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 256 256" x="592.667" y="190" width="414.667" height="300" preserveAspectRatio="xMidYMid meet">
+  <title id="c1-title">Warehouse Manager — Fork and crate</title>
+  <path id="c1-fork" fill="#111" d="M28 28 H68 V188 H186.43 L228 212 V228 H68 A40 40 0 0 1 28 188 Z"/>
+  <rect id="c1-crate" fill="#111" x="88" y="72" width="96" height="96" rx="8"/>
+</svg>
+</g><g><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" x="592.667" y="514" width="414.667" height="210" preserveAspectRatio="xMidYMid meet">
+<rect width="256" height="256" rx="56" fill="#2f62d8"/>
+<g transform="translate(48.64 48.64) scale(0.62)">
+  <path id="l1-fork" fill="#ffffff" d="M28 28 H68 V188 H186.43 L228 212 V228 H68 A40 40 0 0 1 28 188 Z"/>
+  <rect id="l1-crate" fill="#f2b04a" x="88" y="72" width="96" height="96" rx="8"/>
+</g>
+</svg>
+</g><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 256 256" x="592.667" y="750" width="64" height="64" preserveAspectRatio="xMidYMid meet">
+  <title id="s164-title">Warehouse Manager — Fork and crate</title>
+  <path id="s164-fork" fill="#111" d="M28 28 H68 V188 H186.43 L228 212 V228 H68 A40 40 0 0 1 28 188 Z"/>
+  <rect id="s164-crate" fill="#111" x="88" y="72" width="96" height="96" rx="8"/>
+</svg>
+</g><text x="624.667" y="834" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">64px</text><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 256 256" x="682.667" y="782" width="32" height="32" preserveAspectRatio="xMidYMid meet">
+  <title id="s132-title">Warehouse Manager — Fork and crate</title>
+  <path id="s132-fork" fill="#111" d="M28 28 H68 V188 H186.43 L228 212 V228 H68 A40 40 0 0 1 28 188 Z"/>
+  <rect id="s132-crate" fill="#111" x="88" y="72" width="96" height="96" rx="8"/>
+</svg>
+</g><text x="698.667" y="834" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">32px</text><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 256 256" x="740.667" y="798" width="16" height="16" preserveAspectRatio="xMidYMid meet">
+  <title id="s116-title">Warehouse Manager — Fork and crate</title>
+  <path id="s116-fork" fill="#111" d="M28 28 H68 V188 H186.43 L228 212 V228 H68 A40 40 0 0 1 28 188 Z"/>
+  <rect id="s116-crate" fill="#111" x="88" y="72" width="96" height="96" rx="8"/>
+</svg>
+</g><text x="748.667" y="834" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">16px</text><text x="592.6666666666667" y="870" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#161616">B · Fork &amp; crate</text><text x="592.6666666666667" y="904" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#555">A forklift fork carrying one crate: things</text><text x="592.6666666666667" y="930" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#555">go to the warehouse and come back.</text><rect x="1065.33" y="150" width="474.667" height="864" rx="18" fill="#fff" stroke="#e4e4e0" stroke-width="1"/><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 256 256" x="1095.33" y="190" width="414.667" height="300" preserveAspectRatio="xMidYMid meet">
+  <title id="c2-title">Warehouse Manager — Half-raised shutter</title>
+  <path id="c2-door" fill="#111" fill-rule="evenodd" d="M32 224 V60 A28 28 0 0 1 60 32 H196 A28 28 0 0 1 224 60 V224 H192 V132 H64 V224 Z M64 68 H192 V84 H64 Z M64 100 H192 V116 H64 Z"/>
+  <rect id="c2-crate" fill="#111" x="100" y="168" width="56" height="56" rx="6"/>
+</svg>
+</g><g><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" x="1095.33" y="514" width="414.667" height="210" preserveAspectRatio="xMidYMid meet">
+<rect width="256" height="256" rx="56" fill="#2f62d8"/>
+<g transform="translate(48.64 48.64) scale(0.62)">
+  <path id="l2-door" fill="#ffffff" fill-rule="evenodd" d="M32 224 V60 A28 28 0 0 1 60 32 H196 A28 28 0 0 1 224 60 V224 H192 V132 H64 V224 Z M64 68 H192 V84 H64 Z M64 100 H192 V116 H64 Z"/>
+  <rect id="l2-crate" fill="#f2b04a" x="100" y="168" width="56" height="56" rx="6"/>
+</g>
+</svg>
+</g><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 256 256" x="1095.33" y="750" width="64" height="64" preserveAspectRatio="xMidYMid meet">
+  <title id="s264-title">Warehouse Manager — Half-raised shutter</title>
+  <path id="s264-door" fill="#111" fill-rule="evenodd" d="M32 224 V60 A28 28 0 0 1 60 32 H196 A28 28 0 0 1 224 60 V224 H192 V132 H64 V224 Z M64 68 H192 V84 H64 Z M64 100 H192 V116 H64 Z"/>
+  <rect id="s264-crate" fill="#111" x="100" y="168" width="56" height="56" rx="6"/>
+</svg>
+</g><text x="1127.33" y="834" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">64px</text><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 256 256" x="1185.33" y="782" width="32" height="32" preserveAspectRatio="xMidYMid meet">
+  <title id="s232-title">Warehouse Manager — Half-raised shutter</title>
+  <path id="s232-door" fill="#111" fill-rule="evenodd" d="M32 224 V60 A28 28 0 0 1 60 32 H196 A28 28 0 0 1 224 60 V224 H192 V132 H64 V224 Z M64 68 H192 V84 H64 Z M64 100 H192 V116 H64 Z"/>
+  <rect id="s232-crate" fill="#111" x="100" y="168" width="56" height="56" rx="6"/>
+</svg>
+</g><text x="1201.33" y="834" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">32px</text><g><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 256 256" x="1243.33" y="798" width="16" height="16" preserveAspectRatio="xMidYMid meet">
+  <title id="s216-title">Warehouse Manager — Half-raised shutter</title>
+  <path id="s216-door" fill="#111" fill-rule="evenodd" d="M32 224 V60 A28 28 0 0 1 60 32 H196 A28 28 0 0 1 224 60 V224 H192 V132 H64 V224 Z M64 68 H192 V84 H64 Z M64 100 H192 V116 H64 Z"/>
+  <rect id="s216-crate" fill="#111" x="100" y="168" width="56" height="56" rx="6"/>
+</svg>
+</g><text x="1251.33" y="834" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#8a8a8a" text-anchor="middle">16px</text><text x="1095.3333333333335" y="870" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="700" fill="#161616">C · Shutter</text><text x="1095.3333333333335" y="904" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#555">A warehouse shutter, half raised, with a</text><text x="1095.3333333333335" y="930" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#555">crate waiting behind it.</text></svg>

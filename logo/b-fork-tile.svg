@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<rect width="256" height="256" rx="56" fill="#2f62d8"/>
+<g transform="translate(48.64 48.64) scale(0.62)">
+  <path id="fork" fill="#ffffff" d="M28 28 H68 V188 H186.43 L228 212 V228 H68 A40 40 0 0 1 28 188 Z"/>
+  <rect id="crate" fill="#f2b04a" x="88" y="72" width="96" height="96" rx="8"/>
+</g>
+</svg>

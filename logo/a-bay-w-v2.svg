@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">Warehouse Manager — Bay W</title>
+  <path id="rack" fill="#111" d="M16 36 H44 V180 A12 12 0 0 0 56 192 H102 A12 12 0 0 0 114 180 V100 H142 V180 A12 12 0 0 0 154 192 H200 A12 12 0 0 0 212 180 V36 H240 V180 A40 40 0 0 1 200 220 H56 A40 40 0 0 1 16 180 Z"/>
+  <rect id="crate" fill="#111" x="56" y="134" width="46" height="46" rx="6"/>
+</svg>

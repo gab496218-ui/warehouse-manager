@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">Warehouse Manager — Fork and crate</title>
+  <path id="fork" fill="#111" d="M28 28 H68 V188 H186.43 L228 212 V228 H68 A40 40 0 0 1 28 188 Z"/>
+  <rect id="crate" fill="#111" x="88" y="72" width="96" height="96" rx="8"/>
+</svg>

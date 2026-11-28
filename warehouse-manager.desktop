@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Warehouse Manager
+Comment=Archive apps and games from the SSD to the slow HDD and bring them back
+Exec=python3 warehouse_manager.py
+Icon=warehouse-manager
+Terminal=false
+Categories=Utility;
+StartupWMClass=warehouse-manager

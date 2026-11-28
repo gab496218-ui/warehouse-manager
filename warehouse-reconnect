@@ -1,0 +1,33 @@
+#!/bin/bash
+# Software replug of the warehouse drive: drop the disk the kernel gave up on, rescan the SATA ports, mount it again.
+# Install root-owned:  sudo install -m755 warehouse-reconnect /usr/local/sbin/warehouse-reconnect
+# Warehouse Manager starts it through pkexec with the warehouse folder as its argument. Writes nothing to the disk.
+# Only works for a drive listed in /etc/fstab (UUID=...).
+set -u
+WH=$(realpath -m -- "${1:-}")
+# the fstab mount point that holds the warehouse folder (longest match); never the root filesystem
+MNT=""; SRC=""
+while read -r src mp _; do
+  [[ "$src" == \#* || -z "$mp" || "$mp" == / ]] && continue
+  if [[ "$WH" == "$mp" || "$WH" == "$mp"/* ]] && (( ${#mp} > ${#MNT} )); then MNT=$mp; SRC=$src; fi
+done < /etc/fstab
+[[ -n "$MNT" && "$SRC" == UUID=* ]] || { echo "The warehouse drive is not in /etc/fstab with a UUID, so it can't be reconnected automatically."; exit 1; }
+UUID=${SRC#UUID=}; DEV="/dev/disk/by-uuid/$UUID"
+if findmnt -rn "$MNT" >/dev/null; then
+  if [[ ",$(findmnt -rno OPTIONS "$MNT")," == *,rw,* ]] && timeout 20 touch "$MNT/.probe" 2>/dev/null; then
+    rm -f "$MNT/.probe"; echo "The drive is already connected and working."; exit 0
+  fi
+  umount "$MNT" 2>/dev/null || umount -l "$MNT"          # mounted but dead: let go of it first
+fi
+if [ -e "$DEV" ]; then                                    # drop the whole disk holding that filesystem
+  disk=$(lsblk -no PKNAME "$(readlink -f "$DEV")" | head -1)
+  [ -n "$disk" ] && [ -w "/sys/block/$disk/device/delete" ] && echo 1 > "/sys/block/$disk/device/delete"
+  sleep 3
+fi
+for h in /sys/class/scsi_host/host*/scan; do echo "- - -" > "$h"; done
+for i in $(seq 100); do [ -e "$DEV" ] && break; sleep 1; done
+[ -e "$DEV" ] || { echo "The drive did not come back. Shut the PC down completely, wait ten seconds, and start it again."; exit 1; }
+UNIT=$(systemd-escape -p --suffix=mount "$MNT")
+systemctl reset-failed "$UNIT" 2>/dev/null
+timeout 660 systemctl start "$UNIT" || { echo "The drive is back but its filesystem could not be mounted."; exit 1; }
+echo "The drive is connected again."

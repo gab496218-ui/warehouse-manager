@@ -1,0 +1,9 @@
+__pycache__/
+shot-*.png
+test-run.mp4
+logo/footage/
+logo/*-v1.*
+logo/old-icon.svg
+logo/logo-intro*.mp4
+logo/footage-long/
+logo/warehouse-manager-presentation.mp4

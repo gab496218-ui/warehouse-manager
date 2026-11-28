@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">Warehouse Manager — Half-raised shutter</title>
+  <path id="door" fill="#111" fill-rule="evenodd" d="M32 224 V60 A28 28 0 0 1 60 32 H196 A28 28 0 0 1 224 60 V224 H192 V132 H64 V224 Z M64 68 H192 V84 H64 Z M64 100 H192 V116 H64 Z"/>
+  <rect id="crate" fill="#111" x="100" y="168" width="56" height="56" rx="6"/>
+</svg>
